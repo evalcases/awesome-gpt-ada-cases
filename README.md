@@ -1,0 +1,57 @@
+<a href="https://www.evalcases.com/models/gpt-ada"><img src="assets/banner.png" width="100%" alt="GPT-Ada examples &amp; prompts on EvalCases"></a>
+
+# Awesome GPT-Ada cases: examples & prompts
+
+> “A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.” — [OpenAI](https://openai.com/index/voyager/)
+
+The best real-world GPT-Ada outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+
+**Vendor:** OpenAI  
+**Released:** 2026-12-20  
+**On EvalCases:** https://www.evalcases.com/models/gpt-ada
+
+## Cases (14)
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/openai-gpt-ada-critterz-bite-size-town-games"><img src="assets/thumbs/openai-gpt-ada-critterz-bite-size-town-games.jpg" width="200" alt="CRITTERZ &amp; Bite Size Town: Two Playable Unreal Engine Games Built in Two Weeks"></a><br><a href="cases/openai-gpt-ada-critterz-bite-size-town-games.md">CRITTERZ &amp; Bite Size Town: Two Playable Unreal Engine Games Built in Two Weeks</a> · 👍 3k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/higgsfield-gpt-ada-aaa-anime-game"><img src="assets/thumbs/higgsfield-gpt-ada-aaa-anime-game.jpg" width="200" alt="AAA Playable 3D Anime Game Built in 7 Hours"></a><br><a href="cases/higgsfield-gpt-ada-aaa-anime-game.md">AAA Playable 3D Anime Game Built in 7 Hours</a> · 👍 703</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/adilinthewild-gpt-ada-7h-blender-animation"><img src="assets/thumbs/adilinthewild-gpt-ada-7h-blender-animation.jpg" width="200" alt="One-Shot Cyberpunk Character 3D Animation in Blender (7 Hours, 1B Tokens)"></a><br><a href="cases/adilinthewild-gpt-ada-7h-blender-animation.md">One-Shot Cyberpunk Character 3D Animation in Blender (7 Hours, 1B Tokens)</a> · 👍 629</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/higgsfield-gpt-ada-open-world-block-game"><img src="assets/thumbs/higgsfield-gpt-ada-open-world-block-game.jpg" width="200" alt="Open-World Block Survival Game in Unreal Engine (8 Hours)"></a><br><a href="cases/higgsfield-gpt-ada-open-world-block-game.md">Open-World Block Survival Game in Unreal Engine (8 Hours)</a> · 👍 643</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/higgsfield-gpt-ada-pure-code-showcase"><img src="assets/thumbs/higgsfield-gpt-ada-pure-code-showcase.jpg" width="200" alt="Futuristic 3D Cityscape Built Fully With Code &amp; Higgsfield Plugin"></a><br><a href="cases/higgsfield-gpt-ada-pure-code-showcase.md">Futuristic 3D Cityscape Built Fully With Code &amp; Higgsfield Plugin</a> · 👍 631</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/higgsfield-gpt-ada-10min-4k-vfx-shot"><img src="assets/thumbs/higgsfield-gpt-ada-10min-4k-vfx-shot.jpg" width="200" alt="10-Minute 4K VFX Shot in Three.js &amp; Unreal Engine"></a><br><a href="cases/higgsfield-gpt-ada-10min-4k-vfx-shot.md">10-Minute 4K VFX Shot in Three.js &amp; Unreal Engine</a> · 👍 540</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chetaslua-gpt-ada-mascot-launch-cartoon"><img src="assets/thumbs/chetaslua-gpt-ada-mascot-launch-cartoon.jpg" width="200" alt="20-Second Lime Plush Mascot Launch Cartoon (One-Shot Pure Code)"></a><br><a href="cases/chetaslua-gpt-ada-mascot-launch-cartoon.md">20-Second Lime Plush Mascot Launch Cartoon (One-Shot Pure Code)</a> · 👍 570</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/axultan-gpt-ada-physics-ar-smart-glasses"><img src="assets/thumbs/axultan-gpt-ada-physics-ar-smart-glasses.jpg" width="200" alt="Physics-Based Billiards AR Assistant for Smart Glasses"></a><br><a href="cases/axultan-gpt-ada-physics-ar-smart-glasses.md">Physics-Based Billiards AR Assistant for Smart Glasses</a> · 👍 504</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/higgsfield-gpt-ada-pure-code-cinematic-3d"><img src="assets/thumbs/higgsfield-gpt-ada-pure-code-cinematic-3d.jpg" width="200" alt="Cinematic 3D Muscle Car Sequence in Pure Code"></a><br><a href="cases/higgsfield-gpt-ada-pure-code-cinematic-3d.md">Cinematic 3D Muscle Car Sequence in Pure Code</a> · 👍 515</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/higgsfield-gpt-ada-library-of-alexandria-blender"><img src="assets/thumbs/higgsfield-gpt-ada-library-of-alexandria-blender.jpg" width="200" alt="Historical Reconstruction of the Ancient Library of Alexandria in Blender"></a><br><a href="cases/higgsfield-gpt-ada-library-of-alexandria-blender.md">Historical Reconstruction of the Ancient Library of Alexandria in Blender</a> · 👍 472</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/higgsfield-gpt-ada-van-gogh-cpp-brushstrokes"><img src="assets/thumbs/higgsfield-gpt-ada-van-gogh-cpp-brushstrokes.jpg" width="200" alt="Reverse-Engineered Van Gogh Painting in C++ (112,000 Brushstrokes)"></a><br><a href="cases/higgsfield-gpt-ada-van-gogh-cpp-brushstrokes.md">Reverse-Engineered Van Gogh Painting in C++ (112,000 Brushstrokes)</a> · 👍 390</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/madmadhere-gpt-ada-realtime-dice-odds"><img src="assets/thumbs/madmadhere-gpt-ada-realtime-dice-odds.jpg" width="200" alt="Real-Time 3D Dice Tracking &amp; Mid-Air Odds Calculator"></a><br><a href="cases/madmadhere-gpt-ada-realtime-dice-odds.md">Real-Time 3D Dice Tracking &amp; Mid-Air Odds Calculator</a> · 👍 383</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chetaslua-gpt-ada-vs-opus-5-6-lumen-commercial"><img src="assets/thumbs/chetaslua-gpt-ada-vs-opus-5-6-lumen-commercial.jpg" width="200" alt="GPT-Ada vs Claude Opus 5.6: 30-Second 'Lumen' Tech Commercial in Pure Code"></a><br><a href="cases/chetaslua-gpt-ada-vs-opus-5-6-lumen-commercial.md">GPT-Ada vs Claude Opus 5.6: 30-Second 'Lumen' Tech Commercial in Pure Code</a> · 👍 325</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chetaslua-gpt-ada-perfume-commercial-code"><img src="assets/thumbs/chetaslua-gpt-ada-perfume-commercial-code.jpg" width="200" alt="12-Second Refractive Glass Perfume Commercial in Pure Code"></a><br><a href="cases/chetaslua-gpt-ada-perfume-commercial-code.md">12-Second Refractive Glass Perfume Commercial in Pure Code</a> · 👍 324</td>
+</tr>
+</table>
+
+## Comparisons (2)
+
+GPT-Ada side by side with other models. Each comparison also appears in the other models' repos.
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chetaslua-gpt-ada-vs-opus-5-6-sneaker-commercial"><img src="assets/thumbs/chetaslua-gpt-ada-vs-opus-5-6-sneaker-commercial.jpg" width="200" alt="GPT-Ada vs Claude Opus 5.6: 36-Second Knit Sneaker Commercial in Pure Code"></a><br><a href="comparisons/chetaslua-gpt-ada-vs-opus-5-6-sneaker-commercial.md">GPT-Ada vs Claude Opus 5.6: 36-Second Knit Sneaker Commercial in Pure Code</a> · 👍 536</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/daxiaz92304-gpt-ada-vs-opus-5-6-blender-threejs"><img src="assets/thumbs/daxiaz92304-gpt-ada-vs-opus-5-6-blender-threejs.jpg" width="200" alt="GPT-Ada (Blender) vs Claude Opus 5.6 (Three.js): Rainy Rally Car Cockpit"></a><br><a href="comparisons/daxiaz92304-gpt-ada-vs-opus-5-6-blender-threejs.md">GPT-Ada (Blender) vs Claude Opus 5.6 (Three.js): Rainy Rally Car Cockpit</a> · 👍 13</td>
+</tr>
+</table>
+
+## What gets in
+
+Only good cases: ones whose original post reached our likes, views or heat bar (at least 100 points, likes + 2 × bookmarks).
+
+## Credit and removal
+
+Prompts and outputs belong to their original authors; every file names the author and links the original post. If you are the author and want a case removed, [open an issue](https://github.com/evalcases/awesome-gpt-ada-cases/issues/new).
