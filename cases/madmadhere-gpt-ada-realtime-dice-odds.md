@@ -9,7 +9,7 @@ A real-time computer vision and 3D physics tracking interface built with GPT-Ada
 | Model | [GPT-Ada](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@madmadhere](https://x.com/madmadhere) |
-| Original post | 15k views · 383 likes · 298 reposts · 113 bookmarks · 13 replies (as of 2026-12-22) |
+| Original post | 19k views · 423 likes · 330 reposts · 118 bookmarks · 14 replies (as of 2026-12-22) |
 
 ## Output
 

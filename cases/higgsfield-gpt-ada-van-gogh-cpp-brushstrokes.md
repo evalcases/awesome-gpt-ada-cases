@@ -9,7 +9,7 @@ GPT-Ada analyzed color, brightness, and brushstroke direction across 379 Van Gog
 | Model | [GPT-Ada](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 12k views · 390 likes · 293 reposts · 123 bookmarks · 12 replies (as of 2026-12-22) |
+| Original post | 15k views · 438 likes · 330 reposts · 131 bookmarks · 14 replies (as of 2026-12-22) |
 
 ## Output
 
