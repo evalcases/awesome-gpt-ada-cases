@@ -10,7 +10,7 @@ A 4K VFX shot produced by GPT-Ada with Higgsfield Plugin in 10 minutes across 3 
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Three.js |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 49k views · 810 likes · 350 reposts · 231 bookmarks · 36 replies (as of 2026-12-22) |
+| Original post | 51k views · 826 likes · 354 reposts · 234 bookmarks · 37 replies (as of 2026-12-23) |
 
 ## Output
 

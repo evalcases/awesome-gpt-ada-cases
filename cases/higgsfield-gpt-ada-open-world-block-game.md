@@ -10,7 +10,7 @@ A playable first-person open-world block game built with GPT-Ada, Higgsfield Plu
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 65k views · 899 likes · 350 reposts · 242 bookmarks · 50 replies (as of 2026-12-22) |
+| Original post | 70k views · 930 likes · 353 reposts · 253 bookmarks · 53 replies (as of 2026-12-23) |
 
 ## Output
 
