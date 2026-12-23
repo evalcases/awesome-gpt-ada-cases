@@ -7,10 +7,10 @@
 The best real-world GPT-Ada outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** OpenAI  
-**Released:** 2026-12-20  
+**Released:** 2026-12-21  
 **On EvalCases:** https://www.evalcases.com/models/gpt-ada
 
-## Cases (14)
+## Cases (16)
 
 <table>
 <tr>
@@ -29,15 +29,17 @@ The best real-world GPT-Ada outputs people posted, picked by [EvalCases](https:/
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chetaslua-gpt-ada-mascot-launch-cartoon"><img src="assets/thumbs/chetaslua-gpt-ada-mascot-launch-cartoon.jpg" width="200" alt="20-Second Lime Plush Mascot Launch Cartoon (One-Shot Pure Code)"></a><br><a href="cases/chetaslua-gpt-ada-mascot-launch-cartoon.md">20-Second Lime Plush Mascot Launch Cartoon (One-Shot Pure Code)</a> · 👍 669</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/axultan-gpt-ada-physics-ar-smart-glasses"><img src="assets/thumbs/axultan-gpt-ada-physics-ar-smart-glasses.jpg" width="200" alt="Physics-Based Billiards AR Assistant for Smart Glasses"></a><br><a href="cases/axultan-gpt-ada-physics-ar-smart-glasses.md">Physics-Based Billiards AR Assistant for Smart Glasses</a> · 👍 553</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/higgsfield-gpt-ada-library-of-alexandria-blender"><img src="assets/thumbs/higgsfield-gpt-ada-library-of-alexandria-blender.jpg" width="200" alt="Historical Reconstruction of the Ancient Library of Alexandria in Blender"></a><br><a href="cases/higgsfield-gpt-ada-library-of-alexandria-blender.md">Historical Reconstruction of the Ancient Library of Alexandria in Blender</a> · 👍 548</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chetaslua-gpt-ada-vs-opus-5-6-lumen-commercial"><img src="assets/thumbs/chetaslua-gpt-ada-vs-opus-5-6-lumen-commercial.jpg" width="200" alt="GPT-Ada vs Claude Opus 5.6: 30-Second 'Lumen' Tech Commercial in Pure Code"></a><br><a href="cases/chetaslua-gpt-ada-vs-opus-5-6-lumen-commercial.md">GPT-Ada vs Claude Opus 5.6: 30-Second 'Lumen' Tech Commercial in Pure Code</a> · 👍 491</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-lace-tights-character-tearing-gpt-ada"><img src="assets/thumbs/blender-lace-tights-character-tearing-gpt-ada.jpg" width="200" alt="Blender Character with Lace Tights That Rip When Pulled"></a><br><a href="cases/blender-lace-tights-character-tearing-gpt-ada.md">Blender Character with Lace Tights That Rip When Pulled</a> · 👍 244</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chetaslua-gpt-ada-vs-opus-5-6-lumen-commercial"><img src="assets/thumbs/chetaslua-gpt-ada-vs-opus-5-6-lumen-commercial.jpg" width="200" alt="GPT-Ada vs Claude Opus 5.6: 30-Second 'Lumen' Tech Commercial in Pure Code"></a><br><a href="cases/chetaslua-gpt-ada-vs-opus-5-6-lumen-commercial.md">GPT-Ada vs Claude Opus 5.6: 30-Second 'Lumen' Tech Commercial in Pure Code</a> · 👍 491</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/higgsfield-gpt-ada-van-gogh-cpp-brushstrokes"><img src="assets/thumbs/higgsfield-gpt-ada-van-gogh-cpp-brushstrokes.jpg" width="200" alt="Reverse-Engineered Van Gogh Painting in C++ (112,000 Brushstrokes)"></a><br><a href="cases/higgsfield-gpt-ada-van-gogh-cpp-brushstrokes.md">Reverse-Engineered Van Gogh Painting in C++ (112,000 Brushstrokes)</a> · 👍 438</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/madmadhere-gpt-ada-realtime-dice-odds"><img src="assets/thumbs/madmadhere-gpt-ada-realtime-dice-odds.jpg" width="200" alt="Real-Time 3D Dice Tracking &amp; Mid-Air Odds Calculator"></a><br><a href="cases/madmadhere-gpt-ada-realtime-dice-odds.md">Real-Time 3D Dice Tracking &amp; Mid-Air Odds Calculator</a> · 👍 423</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/creature-rigging-fluid-destruction-vfx-gpt-ada"><img src="assets/thumbs/creature-rigging-fluid-destruction-vfx-gpt-ada.jpg" width="200" alt="Creature Rigging, Fluid and Destruction VFX with GPT-Ada in Houdini"></a><br><a href="cases/creature-rigging-fluid-destruction-vfx-gpt-ada.md">Creature Rigging, Fluid and Destruction VFX with GPT-Ada in Houdini</a> · 👍 385</td>
 </tr>
 </table>
 
-## Comparisons (3)
+## Comparisons (5)
 
 GPT-Ada side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -45,7 +47,11 @@ GPT-Ada side by side with other models. Each comparison also appears in the othe
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chetaslua-gpt-ada-vs-opus-5-6-sneaker-commercial"><img src="assets/thumbs/chetaslua-gpt-ada-vs-opus-5-6-sneaker-commercial.jpg" width="200" alt="GPT-Ada vs Claude Opus 5.6: 36-Second Knit Sneaker Commercial in Pure Code"></a><br><a href="comparisons/chetaslua-gpt-ada-vs-opus-5-6-sneaker-commercial.md">GPT-Ada vs Claude Opus 5.6: 36-Second Knit Sneaker Commercial in Pure Code</a> · 👍 2.3k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/daxiaz92304-gpt-ada-vs-opus-5-6-blender-threejs"><img src="assets/thumbs/daxiaz92304-gpt-ada-vs-opus-5-6-blender-threejs.jpg" width="200" alt="GPT-Ada (Blender) vs Claude Opus 5.6 (Three.js): Rainy Rally Car Cockpit"></a><br><a href="comparisons/daxiaz92304-gpt-ada-vs-opus-5-6-blender-threejs.md">GPT-Ada (Blender) vs Claude Opus 5.6 (Three.js): Rainy Rally Car Cockpit</a> · 👍 1.4k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rainy-rally-car-scene-gpt-ada-vs-astra"><img src="assets/thumbs/rainy-rally-car-scene-gpt-ada-vs-astra.jpg" width="200" alt="Rainy Rally Car Scene: GPT-Ada vs GPT-6.3 Astra"></a><br><a href="comparisons/rainy-rally-car-scene-gpt-ada-vs-astra.md">Rainy Rally Car Scene: GPT-Ada vs GPT-6.3 Astra</a> · 👍 1.1k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aimind-gpt-ada-vs-astra-jelly-dragon-fruit"><img src="assets/thumbs/aimind-gpt-ada-vs-astra-jelly-dragon-fruit.jpg" width="200" alt="GPT-Ada vs GPT-6.3 Astra: Jelly Dragon Fruit Slicing Physics (10, 100, 500 Pieces)"></a><br><a href="comparisons/aimind-gpt-ada-vs-astra-jelly-dragon-fruit.md">GPT-Ada vs GPT-6.3 Astra: Jelly Dragon Fruit Slicing Physics (10, 100, 500 Pieces)</a> · 👍 56</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/code-generated-corridor-short-gpt-ada-vs-opus-5-6"><img src="assets/thumbs/code-generated-corridor-short-gpt-ada-vs-opus-5-6.jpg" width="200" alt="Code-Generated 20-Second Corridor Short: GPT-Ada and Opus 5.6"></a><br><a href="comparisons/code-generated-corridor-short-gpt-ada-vs-opus-5-6.md">Code-Generated 20-Second Corridor Short: GPT-Ada and Opus 5.6</a> · 👍 33</td>
 </tr>
 </table>
 
