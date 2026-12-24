@@ -10,7 +10,7 @@ The best real-world GPT-Ada outputs people posted, picked by [EvalCases](https:/
 **Released:** 2026-12-21  
 **On EvalCases:** https://www.evalcases.com/models/gpt-ada
 
-## Cases (17)
+## Cases (19)
 
 <table>
 <tr>
@@ -39,6 +39,8 @@ The best real-world GPT-Ada outputs people posted, picked by [EvalCases](https:/
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/madmadhere-gpt-ada-realtime-dice-odds"><img src="assets/thumbs/madmadhere-gpt-ada-realtime-dice-odds.jpg" width="200" alt="Real-Time 3D Dice Tracking &amp; Mid-Air Odds Calculator"></a><br><a href="cases/madmadhere-gpt-ada-realtime-dice-odds.md">Real-Time 3D Dice Tracking &amp; Mid-Air Odds Calculator</a> · 👍 424</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dark-fantasy-candle-game-one-shot-gpt-ada"><img src="assets/thumbs/dark-fantasy-candle-game-one-shot-gpt-ada.jpg" width="200" alt="Dark Fantasy Cathedral Candle Game in Pure Code"></a><br><a href="cases/dark-fantasy-candle-game-one-shot-gpt-ada.md">Dark Fantasy Cathedral Candle Game in Pure Code</a> · 👍 347</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aerial-island-city-flyover-gpt-ada"><img src="assets/thumbs/aerial-island-city-flyover-gpt-ada.jpg" width="200" alt="Aerial Flyover of a Densely Built Island City"></a><br><a href="cases/aerial-island-city-flyover-gpt-ada.md">Aerial Flyover of a Densely Built Island City</a> · 👍 175</td>
 </tr>
 </table>
 
