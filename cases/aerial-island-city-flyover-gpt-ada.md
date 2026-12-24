@@ -9,7 +9,7 @@ An aerial drone-style shot circling a densely built island city surrounded by op
 | Model | [GPT-Ada](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@yyyole](https://x.com/yyyole) |
-| Original post | 29k views · 175 likes · 14 reposts · 94 bookmarks · 11 replies (as of 2026-12-24) |
+| Original post | 30k views · 191 likes · 15 reposts · 101 bookmarks · 11 replies (as of 2026-12-24) |
 
 ## Output
 
