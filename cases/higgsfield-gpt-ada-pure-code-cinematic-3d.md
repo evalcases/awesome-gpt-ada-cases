@@ -9,7 +9,7 @@ An entire 3D cinematic muscle car garage sequence created by GPT-Ada and Higgsfi
 | Model | [GPT-Ada](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 48k views · 720 likes · 355 reposts · 174 bookmarks · 32 replies (as of 2026-12-23) |
+| Original post | 49k views · 723 likes · 355 reposts · 176 bookmarks · 32 replies (as of 2026-12-24) |
 
 ## Output
 

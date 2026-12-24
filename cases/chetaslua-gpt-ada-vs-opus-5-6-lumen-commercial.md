@@ -9,7 +9,7 @@ Head-to-head pure-code motion design test of GPT-Ada and Claude Opus 5.6 on the 
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 30k views · 495 likes · 20 reposts · 118 bookmarks · 36 replies (as of 2026-12-23) |
+| Original post | 30k views · 495 likes · 20 reposts · 119 bookmarks · 36 replies (as of 2026-12-24) |
 
 ## Prompt
 

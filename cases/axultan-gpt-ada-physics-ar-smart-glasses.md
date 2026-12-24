@@ -9,7 +9,7 @@ A real-time first-person physics-based AR assistant for smart glasses built with
 | Model | [GPT-Ada](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@axultan](https://x.com/axultan) |
-| Original post | 53k views · 560 likes · 346 reposts · 162 bookmarks · 24 replies (as of 2026-12-23) |
+| Original post | 54k views · 563 likes · 346 reposts · 164 bookmarks · 25 replies (as of 2026-12-24) |
 
 ## Output
 
