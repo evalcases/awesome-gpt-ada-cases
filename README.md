@@ -10,7 +10,7 @@ The best real-world GPT-Ada outputs people posted, picked by [EvalCases](https:/
 **Released:** 2026-12-21  
 **On EvalCases:** https://www.evalcases.com/models/gpt-ada
 
-## Cases (19)
+## Cases (24)
 
 <table>
 <tr>
@@ -33,18 +33,25 @@ The best real-world GPT-Ada outputs people posted, picked by [EvalCases](https:/
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/creature-rigging-fluid-destruction-vfx-gpt-ada"><img src="assets/thumbs/creature-rigging-fluid-destruction-vfx-gpt-ada.jpg" width="200" alt="Creature Rigging, Fluid and Destruction VFX with GPT-Ada in Houdini"></a><br><a href="cases/creature-rigging-fluid-destruction-vfx-gpt-ada.md">Creature Rigging, Fluid and Destruction VFX with GPT-Ada in Houdini</a> · 👍 513</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/football-tactics-3d-simulator-gpt-ada"><img src="assets/thumbs/football-tactics-3d-simulator-gpt-ada.jpg" width="200" alt="3D Football Tactics Simulator Replaying Hull City vs Tottenham"></a><br><a href="cases/football-tactics-3d-simulator-gpt-ada.md">3D Football Tactics Simulator Replaying Hull City vs Tottenham</a> · 👍 334</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/higgsfield-gpt-ada-library-of-alexandria-blender"><img src="assets/thumbs/higgsfield-gpt-ada-library-of-alexandria-blender.jpg" width="200" alt="Historical Reconstruction of the Ancient Library of Alexandria in Blender"></a><br><a href="cases/higgsfield-gpt-ada-library-of-alexandria-blender.md">Historical Reconstruction of the Ancient Library of Alexandria in Blender</a> · 👍 549</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chetaslua-gpt-ada-vs-opus-5-6-lumen-commercial"><img src="assets/thumbs/chetaslua-gpt-ada-vs-opus-5-6-lumen-commercial.jpg" width="200" alt="GPT-Ada vs Claude Opus 5.6: 30-Second 'Lumen' Tech Commercial in Pure Code"></a><br><a href="cases/chetaslua-gpt-ada-vs-opus-5-6-lumen-commercial.md">GPT-Ada vs Claude Opus 5.6: 30-Second 'Lumen' Tech Commercial in Pure Code</a> · 👍 495</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/higgsfield-gpt-ada-van-gogh-cpp-brushstrokes"><img src="assets/thumbs/higgsfield-gpt-ada-van-gogh-cpp-brushstrokes.jpg" width="200" alt="Reverse-Engineered Van Gogh Painting in C++ (112,000 Brushstrokes)"></a><br><a href="cases/higgsfield-gpt-ada-van-gogh-cpp-brushstrokes.md">Reverse-Engineered Van Gogh Painting in C++ (112,000 Brushstrokes)</a> · 👍 442</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/higgsfield-gpt-ada-van-gogh-cpp-brushstrokes"><img src="assets/thumbs/higgsfield-gpt-ada-van-gogh-cpp-brushstrokes.jpg" width="200" alt="Reverse-Engineered Van Gogh Painting in C++ (112,000 Brushstrokes)"></a><br><a href="cases/higgsfield-gpt-ada-van-gogh-cpp-brushstrokes.md">Reverse-Engineered Van Gogh Painting in C++ (112,000 Brushstrokes)</a> · 👍 442</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/madmadhere-gpt-ada-realtime-dice-odds"><img src="assets/thumbs/madmadhere-gpt-ada-realtime-dice-odds.jpg" width="200" alt="Real-Time 3D Dice Tracking &amp; Mid-Air Odds Calculator"></a><br><a href="cases/madmadhere-gpt-ada-realtime-dice-odds.md">Real-Time 3D Dice Tracking &amp; Mid-Air Odds Calculator</a> · 👍 424</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dark-fantasy-candle-game-one-shot-gpt-ada"><img src="assets/thumbs/dark-fantasy-candle-game-one-shot-gpt-ada.jpg" width="200" alt="Dark Fantasy Cathedral Candle Game in Pure Code"></a><br><a href="cases/dark-fantasy-candle-game-one-shot-gpt-ada.md">Dark Fantasy Cathedral Candle Game in Pure Code</a> · 👍 347</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aerial-island-city-flyover-gpt-ada"><img src="assets/thumbs/aerial-island-city-flyover-gpt-ada.jpg" width="200" alt="Aerial Flyover of a Densely Built Island City"></a><br><a href="cases/aerial-island-city-flyover-gpt-ada.md">Aerial Flyover of a Densely Built Island City</a> · 👍 175</td>
 </tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/boy-who-spoke-to-the-shadows-horror-game-gpt-ada"><img src="assets/thumbs/boy-who-spoke-to-the-shadows-horror-game-gpt-ada.jpg" width="200" alt="The Boy Who Spoke to the Shadows: Browser Horror Game"></a><br><a href="cases/boy-who-spoke-to-the-shadows-horror-game-gpt-ada.md">The Boy Who Spoke to the Shadows: Browser Horror Game</a> · 👍 155</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hometown-post-apocalyptic-game-map-gpt-ada"><img src="assets/thumbs/hometown-post-apocalyptic-game-map-gpt-ada.jpg" width="200" alt="Hometown Turned into a Post-Apocalyptic Game Map"></a><br><a href="cases/hometown-post-apocalyptic-game-map-gpt-ada.md">Hometown Turned into a Post-Apocalyptic Game Map</a> · 👍 133</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tree-island-builder-website-gpt-ada"><img src="assets/thumbs/tree-island-builder-website-gpt-ada.jpg" width="200" alt="Website to Build and Explore Your Own Tree Island"></a><br><a href="cases/tree-island-builder-website-gpt-ada.md">Website to Build and Explore Your Own Tree Island</a> · 👍 106</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/titanic-never-sank-alternate-history-gpt-ada"><img src="assets/thumbs/titanic-never-sank-alternate-history-gpt-ada.jpg" width="200" alt="What If the Titanic Never Sank? Alternate-History Explainer"></a><br><a href="cases/titanic-never-sank-alternate-history-gpt-ada.md">What If the Titanic Never Sank? Alternate-History Explainer</a> · 👍 125</td>
+</tr>
 </table>
 
-## Comparisons (8)
+## Comparisons (10)
 
 GPT-Ada side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -59,7 +66,11 @@ GPT-Ada side by side with other models. Each comparison also appears in the othe
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/code-generated-corridor-short-gpt-ada-vs-opus-5-6"><img src="assets/thumbs/code-generated-corridor-short-gpt-ada-vs-opus-5-6.jpg" width="200" alt="Code-Generated 20-Second Corridor Short: GPT-Ada and Opus 5.6"></a><br><a href="comparisons/code-generated-corridor-short-gpt-ada-vs-opus-5-6.md">Code-Generated 20-Second Corridor Short: GPT-Ada and Opus 5.6</a> · 👍 122</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/abandoned-subway-station-3d-opus-5-6-vs-gpt-ada"><img src="assets/thumbs/abandoned-subway-station-3d-opus-5-6-vs-gpt-ada.jpg" width="200" alt="Abandoned Subway Station 3D Scene: Claude Opus 5.6 vs GPT-Ada"></a><br><a href="comparisons/abandoned-subway-station-3d-opus-5-6-vs-gpt-ada.md">Abandoned Subway Station 3D Scene: Claude Opus 5.6 vs GPT-Ada</a> · 👍 77</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/wrc-rally-rain-coastal-highway-four-models-comparison"><img src="assets/thumbs/wrc-rally-rain-coastal-highway-four-models-comparison.jpg" width="200" alt="WRC Rally on a Rainy Coastal Highway: Opus 5.6, GPT-Ada Voyager, Astra and Gemini 4 Neon"></a><br><a href="comparisons/wrc-rally-rain-coastal-highway-four-models-comparison.md">WRC Rally on a Rainy Coastal Highway: Opus 5.6, GPT-Ada Voyager, Astra and Gemini 4 Neon</a> · 👍 39</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/animated-character-gpt-ada-vs-astra-comparison"><img src="assets/thumbs/animated-character-gpt-ada-vs-astra-comparison.jpg" width="200" alt="Same Animated Character: GPT-Ada vs GPT-6.3 Astra"></a><br><a href="comparisons/animated-character-gpt-ada-vs-astra-comparison.md">Same Animated Character: GPT-Ada vs GPT-6.3 Astra</a> · 👍 88</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aimind-gpt-ada-vs-astra-jelly-dragon-fruit"><img src="assets/thumbs/aimind-gpt-ada-vs-astra-jelly-dragon-fruit.jpg" width="200" alt="GPT-Ada vs GPT-6.3 Astra: Jelly Dragon Fruit Slicing Physics (10, 100, 500 Pieces)"></a><br><a href="comparisons/aimind-gpt-ada-vs-astra-jelly-dragon-fruit.md">GPT-Ada vs GPT-6.3 Astra: Jelly Dragon Fruit Slicing Physics (10, 100, 500 Pieces)</a> · 👍 56</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cyberpunk-city-game-opus-vs-gpt-ada-comparison"><img src="assets/thumbs/cyberpunk-city-game-opus-vs-gpt-ada-comparison.jpg" width="200" alt="Cyberpunk-Style City Game: Opus 5.6 vs GPT-Ada in Unreal Engine"></a><br><a href="comparisons/cyberpunk-city-game-opus-vs-gpt-ada-comparison.md">Cyberpunk-Style City Game: Opus 5.6 vs GPT-Ada in Unreal Engine</a> · 👍 59</td>
 </tr>
 </table>
 
