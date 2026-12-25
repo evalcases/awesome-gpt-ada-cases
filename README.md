@@ -10,7 +10,7 @@ The best real-world GPT-Ada outputs people posted, picked by [EvalCases](https:/
 **Released:** 2026-12-21  
 **On EvalCases:** https://www.evalcases.com/models/gpt-ada
 
-## Cases (40)
+## Cases (41)
 
 <table>
 <tr>
@@ -59,18 +59,21 @@ The best real-world GPT-Ada outputs people posted, picked by [EvalCases](https:/
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-bhavani-scene"><img src="assets/thumbs/gpt-ada-bhavani-scene.jpg" width="200" alt="Piano Mechanism Scene Made with GPT-Ada"></a><br><a href="cases/gpt-ada-bhavani-scene.md">Piano Mechanism Scene Made with GPT-Ada</a> · 👍 396</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dark-fantasy-candle-game-one-shot-gpt-ada"><img src="assets/thumbs/dark-fantasy-candle-game-one-shot-gpt-ada.jpg" width="200" alt="Dark Fantasy Cathedral Candle Game in Pure Code"></a><br><a href="cases/dark-fantasy-candle-game-one-shot-gpt-ada.md">Dark Fantasy Cathedral Candle Game in Pure Code</a> · 👍 371</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/boy-who-spoke-to-the-shadows-horror-game-gpt-ada"><img src="assets/thumbs/boy-who-spoke-to-the-shadows-horror-game-gpt-ada.jpg" width="200" alt="The Boy Who Spoke to the Shadows: Browser Horror Game"></a><br><a href="cases/boy-who-spoke-to-the-shadows-horror-game-gpt-ada.md">The Boy Who Spoke to the Shadows: Browser Horror Game</a> · 👍 267</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aerial-island-city-flyover-gpt-ada"><img src="assets/thumbs/aerial-island-city-flyover-gpt-ada.jpg" width="200" alt="Aerial Flyover of a Densely Built Island City"></a><br><a href="cases/aerial-island-city-flyover-gpt-ada.md">Aerial Flyover of a Densely Built Island City</a> · 👍 191</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-skeletal-creature-over-city"><img src="assets/thumbs/gpt-ada-skeletal-creature-over-city.jpg" width="200" alt="Skeletal Creature Looming Over a City"></a><br><a href="cases/gpt-ada-skeletal-creature-over-city.md">Skeletal Creature Looming Over a City</a> · 👍 329</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aerial-island-city-flyover-gpt-ada"><img src="assets/thumbs/aerial-island-city-flyover-gpt-ada.jpg" width="200" alt="Aerial Flyover of a Densely Built Island City"></a><br><a href="cases/aerial-island-city-flyover-gpt-ada.md">Aerial Flyover of a Densely Built Island City</a> · 👍 191</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tree-island-builder-website-gpt-ada"><img src="assets/thumbs/tree-island-builder-website-gpt-ada.jpg" width="200" alt="Website to Build and Explore Your Own Tree Island"></a><br><a href="cases/tree-island-builder-website-gpt-ada.md">Website to Build and Explore Your Own Tree Island</a> · 👍 220</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hometown-post-apocalyptic-game-map-gpt-ada"><img src="assets/thumbs/hometown-post-apocalyptic-game-map-gpt-ada.jpg" width="200" alt="Hometown Turned into a Post-Apocalyptic Game Map"></a><br><a href="cases/hometown-post-apocalyptic-game-map-gpt-ada.md">Hometown Turned into a Post-Apocalyptic Game Map</a> · 👍 202</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-minchoi-editable-animation"><img src="assets/thumbs/gpt-ada-minchoi-editable-animation.jpg" width="200" alt="Editable Animated Film Shown with GPT-Ada"></a><br><a href="cases/gpt-ada-minchoi-editable-animation.md">Editable Animated Film Shown with GPT-Ada</a> · 👍 132</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/titanic-never-sank-alternate-history-gpt-ada"><img src="assets/thumbs/titanic-never-sank-alternate-history-gpt-ada.jpg" width="200" alt="What If the Titanic Never Sank? Alternate-History Explainer"></a><br><a href="cases/titanic-never-sank-alternate-history-gpt-ada.md">What If the Titanic Never Sank? Alternate-History Explainer</a> · 👍 153</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/titanic-never-sank-alternate-history-gpt-ada"><img src="assets/thumbs/titanic-never-sank-alternate-history-gpt-ada.jpg" width="200" alt="What If the Titanic Never Sank? Alternate-History Explainer"></a><br><a href="cases/titanic-never-sank-alternate-history-gpt-ada.md">What If the Titanic Never Sank? Alternate-History Explainer</a> · 👍 153</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-conflicttr-climbing-animation"><img src="assets/thumbs/gpt-ada-conflicttr-climbing-animation.jpg" width="200" alt="Mountain Climbing Animation Shared as a GPT-Ada Work"></a><br><a href="cases/gpt-ada-conflicttr-climbing-animation.md">Mountain Climbing Animation Shared as a GPT-Ada Work</a> · 👍 112</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-two-games-in-two-weeks"><img src="assets/thumbs/gpt-ada-two-games-in-two-weeks.jpg" width="200" alt="Two Games Built in Two Weeks with GPT-Ada"></a><br><a href="cases/gpt-ada-two-games-in-two-weeks.md">Two Games Built in Two Weeks with GPT-Ada</a> · 👍 50</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-aerial-scene"><img src="assets/thumbs/gpt-ada-aerial-scene.jpg" width="200" alt="An Aerial Scene Generated by GPT-Ada"></a><br><a href="cases/gpt-ada-aerial-scene.md">An Aerial Scene Generated by GPT-Ada</a> · 👍 67</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-motion-physics-render"><img src="assets/thumbs/gpt-ada-motion-physics-render.jpg" width="200" alt="A GPT-Ada Motion and Rendering Clip About Gravity, Inertia and Collisions"></a><br><a href="cases/gpt-ada-motion-physics-render.md">A GPT-Ada Motion and Rendering Clip About Gravity, Inertia and Collisions</a> · 👍 15</td>
 </tr>
 </table>
