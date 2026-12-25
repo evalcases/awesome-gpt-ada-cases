@@ -10,7 +10,7 @@ A 50-second alternate-history video in pure code where the Titanic misses the ic
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 12k views · 153 likes · 6 reposts · 28 bookmarks · 24 replies (as of 2026-12-25) |
+| Original post | 13k views · 154 likes · 7 reposts · 31 bookmarks · 24 replies (as of 2026-12-25) |
 
 ## Prompt
 

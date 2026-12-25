@@ -9,7 +9,7 @@ Four GPT-Ada clips show animated worlds built in code and 3D tools, including a 
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@choblin29](https://x.com/choblin29) |
-| Original post | 32k views · 598 likes · 31 reposts · 255 bookmarks · 18 replies (as of 2026-12-25) |
+| Original post | 33k views · 600 likes · 31 reposts · 255 bookmarks · 20 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ ConflictTR shares a mountain-climbing animation and says it was created with Ope
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ConflictTR](https://x.com/ConflictTR) |
-| Original post | 45k views · 112 likes · 7 reposts · 28 bookmarks · 8 replies (as of 2026-12-25) |
+| Original post | 46k views · 121 likes · 7 reposts · 30 bookmarks · 8 replies (as of 2026-12-25) |
 
 ## Output
 

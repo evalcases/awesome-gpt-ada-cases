@@ -9,7 +9,7 @@ A close-up of a piano mechanism, shared as a scene made with GPT-Ada using code 
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Bhavani_00007](https://x.com/Bhavani_00007) |
-| Original post | 20k views · 396 likes · 26 reposts · 88 bookmarks · 24 replies (as of 2026-12-25) |
+| Original post | 20k views · 401 likes · 26 reposts · 87 bookmarks · 24 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -10,7 +10,7 @@ A Three.js horror game on a farm, built with GPT-Ada, where the player survives 
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@Linus_K_AI](https://x.com/Linus_K_AI) |
-| Original post | 116k views · 267 likes · 23 reposts · 107 bookmarks · 15 replies (as of 2026-12-25) |
+| Original post | 118k views · 272 likes · 24 reposts · 111 bookmarks · 16 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Andrew Curran shares a photorealistic climbing shot of an ice axe planted in sno
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@AndrewCurran_](https://x.com/AndrewCurran_) |
-| Original post | 1.2M views · 8k likes · 397 reposts · 2.3k bookmarks · 222 replies (as of 2026-12-25) |
+| Original post | 1.3M views · 8.3k likes · 418 reposts · 2.4k bookmarks · 231 replies (as of 2026-12-25) |
 
 ## Output
 
