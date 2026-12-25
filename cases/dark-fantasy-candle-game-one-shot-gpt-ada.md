@@ -9,7 +9,7 @@ A dark fantasy scene in pure code: rows of candles go out in a ruined cathedral,
 | Model | [GPT-Ada](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 19k views · 371 likes · 16 reposts · 72 bookmarks · 47 replies (as of 2026-12-24) |
+| Original post | 20k views · 375 likes · 16 reposts · 77 bookmarks · 46 replies (as of 2026-12-25) |
 
 ## Prompt
 

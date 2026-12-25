@@ -9,7 +9,7 @@ A close-up of a wet metal fixture, posted by OpenAI as GPT-Ada helping artists b
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@OpenAI](https://x.com/OpenAI) |
-| Original post | 112k views · 633 likes · 26 reposts · 82 bookmarks · 11 replies (as of 2026-12-24) |
+| Original post | 128k views · 687 likes · 27 reposts · 93 bookmarks · 16 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A space station tumbles through Jupiter's clouds while a sail breaks free, shown
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@OpenAI](https://x.com/OpenAI) |
-| Original post | 74k views · 728 likes · 26 reposts · 104 bookmarks · 12 replies (as of 2026-12-24) |
+| Original post | 92k views · 797 likes · 29 reposts · 122 bookmarks · 14 replies (as of 2026-12-25) |
 
 ## Output
 
