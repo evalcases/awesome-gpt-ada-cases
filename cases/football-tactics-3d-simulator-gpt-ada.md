@@ -9,7 +9,7 @@ A 3D football tactics simulator built with GPT-Ada that replays key moments of H
 | Model | [GPT-Ada](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@ailker](https://x.com/ailker) |
-| Original post | 42k views · 334 likes · 22 reposts · 263 bookmarks · 25 replies (as of 2026-12-24) |
+| Original post | 81k views · 434 likes · 29 reposts · 326 bookmarks · 30 replies (as of 2026-12-25) |
 
 ## Output
 

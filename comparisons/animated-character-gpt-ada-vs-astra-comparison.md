@@ -9,7 +9,7 @@ A side-by-side animation of a bandaged fighter character, GPT-Ada on the left an
 | Models | [GPT-Ada](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@Angaisb_](https://x.com/Angaisb_) |
-| Original post | 4.8k views · 88 likes · 1 reposts · 9 bookmarks · 8 replies (as of 2026-12-24) |
+| Original post | 11k views · 152 likes · 1 reposts · 13 bookmarks · 10 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 
