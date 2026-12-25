@@ -10,7 +10,7 @@ An anime generated in Higgsfield Anime Studio was fed to GPT-Ada, which then use
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 54k views · 758 likes · 382 reposts · 235 bookmarks · 44 replies (as of 2026-12-24) |
+| Original post | 55k views · 761 likes · 382 reposts · 236 bookmarks · 44 replies (as of 2026-12-25) |
 
 ## Output
 
