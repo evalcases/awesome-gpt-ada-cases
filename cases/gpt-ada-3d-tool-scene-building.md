@@ -13,7 +13,7 @@ A close-up of a wet metal fixture, posted by OpenAI as GPT-Ada helping artists b
 
 ## Output
 
-[![Close-up of a Metal Fixture in a GPT-Ada 3D Scene — watch on EvalCases](https://files.evalcases.com/cases/gpt-ada-3d-tool-scene-building/x-poster-212b693bfa66.jpg)](https://www.evalcases.com/cases/gpt-ada-3d-tool-scene-building)
+[![Close-up of a Metal Fixture in a GPT-Ada 3D Scene — watch on EvalCases](https://files.evalcases.com/cases/gpt-ada-3d-tool-scene-building/poster-3c62d54c79ad.jpg)](https://www.evalcases.com/cases/gpt-ada-3d-tool-scene-building)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/gpt-ada-3d-tool-scene-building)
 
