@@ -10,7 +10,7 @@ GPT-Ada and Higgsfield Plugin pieced together historical evidence online to recr
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 26k views · 554 likes · 362 reposts · 155 bookmarks · 25 replies (as of 2026-12-25) |
+| Original post | 26k views · 555 likes · 362 reposts · 156 bookmarks · 25 replies (as of 2026-12-26) |
 
 ## Output
 
