@@ -9,7 +9,7 @@ bpthaber shares a mountain-climbing animation and says it was created with OpenA
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@bpthaber](https://x.com/bpthaber) |
-| Original post | 185k views · 1.5k likes · 18 reposts · 426 bookmarks · 46 replies (as of 2026-12-25) |
+| Original post | 186k views · 1.5k likes · 18 reposts · 426 bookmarks · 46 replies (as of 2026-12-26) |
 
 ## Output
 
