@@ -9,7 +9,7 @@ A GPT-Ada aerial view of a snowy mountain ridge and shadowed rock face.
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@theaidesk_](https://x.com/theaidesk_) |
-| Original post | 2.5k views · 62 likes · 2 reposts · 10 bookmarks · 4 replies (as of 2026-12-25) |
+| Original post | 2.5k views · 62 likes · 2 reposts · 10 bookmarks · 4 replies (as of 2026-12-26) |
 
 ## Output
 
