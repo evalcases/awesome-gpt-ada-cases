@@ -9,7 +9,7 @@ A thread of GPT-Ada animation clips, including a robot close-up, a red scarf, un
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@minchoi](https://x.com/minchoi) |
-| Original post | 19k views · 138 likes · 13 reposts · 55 bookmarks · 42 replies (as of 2026-12-25) |
+| Original post | 19k views · 141 likes · 13 reposts · 58 bookmarks · 42 replies (as of 2026-12-26) |
 
 ## Output
 

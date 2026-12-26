@@ -9,7 +9,7 @@ OpenAI used GPT-Ada to build two games in two weeks, including a playable island
 | Model | [GPT-Ada](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@masahirochaen](https://x.com/masahirochaen) |
-| Original post | 11k views · 54 likes · 3 reposts · 25 bookmarks · 3 replies (as of 2026-12-25) |
+| Original post | 11k views · 54 likes · 3 reposts · 25 bookmarks · 3 replies (as of 2026-12-26) |
 
 ## Output
 
