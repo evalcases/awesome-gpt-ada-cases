@@ -9,7 +9,7 @@ An underwater animation of fish swimming through a wooden structure, shown as GP
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@OpenAI](https://x.com/OpenAI) |
-| Original post | 197k views · 1.3k likes · 73 reposts · 236 bookmarks · 31 replies (as of 2026-12-25) |
+| Original post | 203k views · 1.3k likes · 74 reposts · 243 bookmarks · 32 replies (as of 2026-12-26) |
 
 ## Output
 
