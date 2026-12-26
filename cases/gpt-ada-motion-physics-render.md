@@ -9,7 +9,7 @@ A clip the author attributes to GPT-Ada, praising its motion generation and rend
 | Model | [GPT-Ada](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@zdz4vr](https://x.com/zdz4vr) |
-| Original post | 5.8k views · 17 likes · 1 reposts · 5 bookmarks · 6 replies (as of 2026-12-26) |
+| Original post | 6k views · 18 likes · 1 reposts · 5 bookmarks · 6 replies (as of 2026-12-26) |
 
 ## Output
 

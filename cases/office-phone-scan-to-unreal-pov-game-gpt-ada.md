@@ -10,7 +10,7 @@ GPT-Ada took phone footage of a real office, reconstructed the 3D environment in
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 52k views · 727 likes · 317 reposts · 237 bookmarks · 31 replies (as of 2026-12-26) |
+| Original post | 54k views · 731 likes · 317 reposts · 241 bookmarks · 31 replies (as of 2026-12-26) |
 
 ## Output
 
