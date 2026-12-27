@@ -9,7 +9,7 @@ Side-by-side comparison of Claude Opus 5.6 and GPT-Ada sculpting and painting th
 | Models | [Claude Opus 5.6](https://github.com/evalcases/awesome-claude-opus-5-6-cases) vs [GPT-Ada](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@Lumitri_x](https://x.com/Lumitri_x) |
-| Original post | 57k views · 537 likes · 25 reposts · 464 bookmarks · 9 replies (as of 2026-12-26) |
+| Original post | 59k views · 548 likes · 25 reposts · 481 bookmarks · 9 replies (as of 2026-12-27) |
 
 ## Side-by-side output
 
