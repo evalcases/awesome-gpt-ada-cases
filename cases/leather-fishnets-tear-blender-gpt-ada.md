@@ -10,7 +10,7 @@ An interactive Blender model of leather shorts and fishnets that rip when dragge
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@Shat_o0](https://x.com/Shat_o0) |
-| Original post | 27k views · 486 likes · 28 reposts · 413 bookmarks · 13 replies (as of 2026-12-27) |
+| Original post | 27k views · 511 likes · 28 reposts · 426 bookmarks · 13 replies (as of 2026-12-27) |
 
 ## Output
 
