@@ -9,7 +9,7 @@ A post-apocalyptic game map rebuilt from the author's hometown, made in early te
 | Model | [GPT-Ada](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@PSDWizzard](https://x.com/PSDWizzard) |
-| Original post | 8.2k views · 204 likes · 18 reposts · 52 bookmarks · 20 replies (as of 2026-12-27) |
+| Original post | 8.2k views · 205 likes · 18 reposts · 53 bookmarks · 20 replies (as of 2026-12-28) |
 
 ## Output
 
