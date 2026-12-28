@@ -10,7 +10,7 @@ A Christmas tree breaks through the floorboards, ornaments fly in, and the light
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender, Three.js |
 | Author | [@athensxbt](https://x.com/athensxbt) |
-| Original post | 9.4k views · 63 likes · 13 reposts · 102 bookmarks · 10 replies (as of 2026-12-27) |
+| Original post | 9.5k views · 63 likes · 13 reposts · 102 bookmarks · 10 replies (as of 2026-12-28) |
 
 ## Prompt
 
