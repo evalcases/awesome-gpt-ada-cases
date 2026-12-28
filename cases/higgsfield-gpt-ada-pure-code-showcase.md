@@ -9,7 +9,7 @@ A sprawling 3D cityscape sequence created by GPT-Ada fully with code and Higgsfi
 | Model | [GPT-Ada](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 51k views · 673 likes · 374 reposts · 181 bookmarks · 54 replies (as of 2026-12-27) |
+| Original post | 51k views · 673 likes · 374 reposts · 180 bookmarks · 54 replies (as of 2026-12-28) |
 
 ## Output
 

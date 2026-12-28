@@ -10,7 +10,7 @@ A 20-second mascot launch cartoon generated in one shot by GPT-Ada on Higgsfield
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 34k views · 674 likes · 27 reposts · 164 bookmarks · 28 replies (as of 2026-12-27) |
+| Original post | 35k views · 674 likes · 27 reposts · 165 bookmarks · 28 replies (as of 2026-12-28) |
 
 ## Prompt
 
