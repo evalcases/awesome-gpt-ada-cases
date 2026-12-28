@@ -9,7 +9,7 @@ Creature rigging, fluid dynamics and destruction physics made by giving GPT-Ada 
 | Model | [GPT-Ada](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
-| Original post | 36k views · 528 likes · 302 reposts · 195 bookmarks · 13 replies (as of 2026-12-27) |
+| Original post | 37k views · 530 likes · 303 reposts · 195 bookmarks · 13 replies (as of 2026-12-28) |
 
 ## Output
 
