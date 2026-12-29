@@ -10,7 +10,7 @@ OpenAI used GPT-Ada to build two playable 3D games in two weeks: turning the upc
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@OpenAI](https://x.com/OpenAI) |
-| Original post | 713k views · 3.5k likes · 260 reposts · 983 bookmarks · 53 replies (as of 2026-12-29) |
+| Original post | 714k views · 3.5k likes · 260 reposts · 982 bookmarks · 53 replies (as of 2026-12-29) |
 
 ## Output
 
