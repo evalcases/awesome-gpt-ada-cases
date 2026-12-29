@@ -9,7 +9,7 @@ A two-minute anime sequence moves from a lantern-lit forest path to a snowy vill
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
-| Original post | 32k views · 300 likes · 205 reposts · 59 bookmarks · 15 replies (as of 2026-12-28) |
+| Original post | 33k views · 303 likes · 204 reposts · 59 bookmarks · 15 replies (as of 2026-12-29) |
 
 ## Output
 
