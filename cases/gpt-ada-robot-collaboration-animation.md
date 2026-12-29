@@ -9,7 +9,7 @@ OpenAI shows a cinematic close-up of a weathered red robot, created collaborativ
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@OpenAI](https://x.com/OpenAI) |
-| Original post | 4.6M views · 20k likes · 1.6k reposts · 5.2k bookmarks · 1.6k replies (as of 2026-12-28) |
+| Original post | 4.7M views · 20k likes · 1.6k reposts · 5.2k bookmarks · 1.7k replies (as of 2026-12-29) |
 
 ## Output
 
