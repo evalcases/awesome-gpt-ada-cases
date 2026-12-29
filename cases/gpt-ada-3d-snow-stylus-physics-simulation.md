@@ -9,7 +9,7 @@ A 30-second behind-the-scenes GPT-Ada simulation demo shared by Greg Brockman sh
 | Model | [GPT-Ada](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@RoundtableSpace](https://x.com/RoundtableSpace) |
-| Original post | 8.9k views · 71 likes · 1 reposts · 11 bookmarks · 2 replies (as of 2026-12-28) |
+| Original post | 9k views · 71 likes · 1 reposts · 11 bookmarks · 2 replies (as of 2026-12-29) |
 
 ## Output
 
