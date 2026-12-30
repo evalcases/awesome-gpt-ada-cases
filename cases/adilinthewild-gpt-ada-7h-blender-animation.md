@@ -10,7 +10,7 @@ A detailed cyberpunk 3D character animation and Blender rigging setup one-shotte
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender, One-shot |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
-| Original post | 33k views · 698 likes · 357 reposts · 241 bookmarks · 34 replies (as of 2026-12-29) |
+| Original post | 33k views · 697 likes · 357 reposts · 240 bookmarks · 34 replies (as of 2026-12-30) |
 
 ## Output
 
