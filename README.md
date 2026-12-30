@@ -23,7 +23,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Christmas Tree Growing Through a Living Room Floor** — GPT-Ada · Animation & video · [View & copy prompt](https://www.evalcases.com/cases/christmas-tree-blender-vs-threejs-gpt-ada)
 - **[Full prompt included] What If the Titanic Never Sank? Alternate-History Explainer** — GPT-Ada · Animation & video · [View & copy prompt](https://www.evalcases.com/cases/titanic-never-sank-alternate-history-gpt-ada)
 
-## Cases (46)
+## Cases (47)
 
 <table>
 <tr>
@@ -89,10 +89,11 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-christmas-mice-blender-short"><img src="assets/thumbs/gpt-ada-christmas-mice-blender-short.jpg" width="200" alt="Christmas Mice Short Made in Blender"></a><br><a href="cases/gpt-ada-christmas-mice-blender-short.md">Christmas Mice Short Made in Blender</a> · 👍 79</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-gta-style-street-scene"><img src="assets/thumbs/gpt-ada-gta-style-street-scene.jpg" width="200" alt="Woman and Child Holding Hands on a Street"></a><br><a href="cases/gpt-ada-gta-style-street-scene.md">Woman and Child Holding Hands on a Street</a> · 👍 85</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/code-generated-quail-chick-hatching"><img src="assets/thumbs/code-generated-quail-chick-hatching.jpg" width="200" alt="A Quail Chick Cracks Its Egg and Hatches"></a><br><a href="cases/code-generated-quail-chick-hatching.md">A Quail Chick Cracks Its Egg and Hatches</a> · 👍 78</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-two-games-in-two-weeks"><img src="assets/thumbs/gpt-ada-two-games-in-two-weeks.jpg" width="200" alt="Two Games Built in Two Weeks with GPT-Ada"></a><br><a href="cases/gpt-ada-two-games-in-two-weeks.md">Two Games Built in Two Weeks with GPT-Ada</a> · 👍 55</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-3d-snow-stylus-physics-simulation"><img src="assets/thumbs/gpt-ada-3d-snow-stylus-physics-simulation.jpg" width="200" alt="Interactive 3D Granular Snow and Stylus Physics Simulation"></a><br><a href="cases/gpt-ada-3d-snow-stylus-physics-simulation.md">Interactive 3D Granular Snow and Stylus Physics Simulation</a> · 👍 71</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-3d-snow-stylus-physics-simulation"><img src="assets/thumbs/gpt-ada-3d-snow-stylus-physics-simulation.jpg" width="200" alt="Interactive 3D Granular Snow and Stylus Physics Simulation"></a><br><a href="cases/gpt-ada-3d-snow-stylus-physics-simulation.md">Interactive 3D Granular Snow and Stylus Physics Simulation</a> · 👍 71</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-mountain-landscape"><img src="assets/thumbs/gpt-ada-mountain-landscape.jpg" width="200" alt="Snowy Mountain Ridge from Above"></a><br><a href="cases/gpt-ada-mountain-landscape.md">Snowy Mountain Ridge from Above</a> · 👍 62</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gpt-ada-motion-physics-render"><img src="assets/thumbs/gpt-ada-motion-physics-render.jpg" width="200" alt="A GPT-Ada Motion and Rendering Clip About Gravity, Inertia and Collisions"></a><br><a href="cases/gpt-ada-motion-physics-render.md">A GPT-Ada Motion and Rendering Clip About Gravity, Inertia and Collisions</a> · 👍 18</td>
 </tr>
