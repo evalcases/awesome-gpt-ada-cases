@@ -9,7 +9,7 @@ An animation in which GPT-Ada turns a dinosaur into a much shorter Triceratops, 
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@OpenAI](https://x.com/OpenAI) |
-| Original post | 137k views · 1.3k likes · 44 reposts · 132 bookmarks · 23 replies (as of 2026-12-29) |
+| Original post | 139k views · 1.3k likes · 44 reposts · 134 bookmarks · 24 replies (as of 2026-12-30) |
 
 ## Output
 
