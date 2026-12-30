@@ -10,7 +10,7 @@ A Blender character built by GPT-Ada: a woman modeled with skin pores, moles, ti
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@0xkumaa](https://x.com/0xkumaa) |
-| Original post | 939k views · 5.7k likes · 253 reposts · 4.5k bookmarks · 88 replies (as of 2026-12-29) |
+| Original post | 949k views · 5.8k likes · 257 reposts · 4.5k bookmarks · 88 replies (as of 2026-12-30) |
 
 ## Output
 
