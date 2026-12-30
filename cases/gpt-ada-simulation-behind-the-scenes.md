@@ -9,7 +9,7 @@ Official behind-the-scenes clip showcasing a physics and scene simulation built 
 | Model | [GPT-Ada](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@gdb](https://x.com/gdb) |
-| Original post | 1.6M views · 13k likes · 601 reposts · 3.3k bookmarks · 405 replies (as of 2026-12-29) |
+| Original post | 1.6M views · 13k likes · 600 reposts · 3.3k bookmarks · 405 replies (as of 2026-12-30) |
 
 ## Output
 

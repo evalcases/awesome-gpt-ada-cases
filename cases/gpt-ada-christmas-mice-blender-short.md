@@ -9,7 +9,7 @@ A Christmas short of mice in a snowy town, made in Blender with GPT-Ada.
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@basakzsy](https://x.com/basakzsy) |
-| Original post | 7.4k views · 77 likes · 8 reposts · 20 bookmarks · 12 replies (as of 2026-12-29) |
+| Original post | 7.5k views · 79 likes · 8 reposts · 21 bookmarks · 12 replies (as of 2026-12-30) |
 
 ## Output
 
