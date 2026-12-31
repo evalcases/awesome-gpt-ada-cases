@@ -10,7 +10,7 @@ Accurate 3D FPV drone flight simulator created with GPT-Ada inside Unreal Engine
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Game Engine |
 | Author | [@fal](https://x.com/fal) |
-| Original post | 28k views · 300 likes · 19 reposts · 115 bookmarks · 30 replies (as of 2026-12-30) |
+| Original post | 28k views · 299 likes · 19 reposts · 117 bookmarks · 30 replies (as of 2026-12-31) |
 
 ## Output
 

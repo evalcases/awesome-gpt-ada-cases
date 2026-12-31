@@ -9,7 +9,7 @@ A realistic animation, generated entirely in code with GPT-Ada according to the 
 | Model | [GPT-Ada](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@alexmashrabov](https://x.com/alexmashrabov) |
-| Original post | 3.3k views · 78 likes · 25 reposts · 19 bookmarks · 19 replies (as of 2026-12-30) |
+| Original post | 30k views · 328 likes · 50 reposts · 90 bookmarks · 55 replies (as of 2026-12-31) |
 
 ## Output
 
