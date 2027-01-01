@@ -9,7 +9,7 @@ An onboard reconstruction shows a Formula 1 lap through the Monaco street circui
 | Model | [GPT-Ada](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@builtbydimi](https://x.com/builtbydimi) |
-| Original post | 14k views · 92 likes · 8 reposts · 57 bookmarks · 18 replies (as of 2026-12-31) |
+| Original post | 14k views · 92 likes · 7 reposts · 57 bookmarks · 18 replies (as of 2027-01-01) |
 
 ## Output
 
