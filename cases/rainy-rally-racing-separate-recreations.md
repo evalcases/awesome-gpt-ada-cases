@@ -9,7 +9,7 @@ Two separate cockpit videos show an original rainy rally racing scene and a recr
 | Model | [GPT-Ada](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@erikqu_](https://x.com/erikqu_) |
-| Original post | 8.4k views · 87 likes · 5 reposts · 16 bookmarks · 12 replies (as of 2027-01-01) |
+| Original post | 36k views · 329 likes · 20 reposts · 65 bookmarks · 49 replies (as of 2027-01-02) |
 
 ## Output
 
